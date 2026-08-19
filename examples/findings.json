@@ -1,0 +1,44 @@
+[
+  {
+    "source": "AWS-Security-Hub",
+    "finding_id": "aws-101",
+    "title": "Public storage bucket permits anonymous reads",
+    "severity": "critical",
+    "asset": "customer-export-bucket",
+    "asset_type": "cloud-storage",
+    "account": "production",
+    "internet_exposed": true,
+    "exploitable": true,
+    "asset_criticality": "critical",
+    "age_days": 2,
+    "description": "Synthetic finding: public access block is disabled."
+  },
+  {
+    "source": "CSPM",
+    "finding_id": "cspm-882",
+    "title": "Public storage bucket permits anonymous reads",
+    "severity": "high",
+    "asset": "customer-export-bucket",
+    "asset_type": "cloud-storage",
+    "account": "production",
+    "internet_exposed": true,
+    "exploitable": true,
+    "asset_criticality": "critical",
+    "age_days": 1,
+    "description": "Synthetic correlated CSPM observation."
+  },
+  {
+    "source": "Endpoint-Protection",
+    "finding_id": "edr-231",
+    "title": "Endpoint missing current security agent",
+    "severity": "medium",
+    "asset": "laptop-042",
+    "asset_type": "endpoint",
+    "account": "corporate",
+    "internet_exposed": false,
+    "exploitable": false,
+    "asset_criticality": "medium",
+    "age_days": 35,
+    "description": "Synthetic finding: agent last checked in 35 days ago."
+  }
+]
