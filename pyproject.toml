@@ -1,0 +1,8 @@
+[project]
+name = "security-findings-orchestrator"
+version = "0.1.0"
+description = "Normalize, prioritize, deduplicate, and route security findings"
+requires-python = ">=3.10"
+
+[project.scripts]
+findings-orchestrator = "findings_orchestrator.cli:main"
